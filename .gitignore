@@ -39,3 +39,5 @@ data/*.json
 
 # Mantener documentación dentro de data
 !data/README.md
+
+*.egg-info/
