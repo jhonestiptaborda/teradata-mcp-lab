@@ -4,9 +4,12 @@ Esta carpeta contiene los archivos utilizados por el laboratorio de Teradata y M
 
 ## Archivos esperados
 
-- `customer_data.csv`
-- `transaction_data.csv`
-- `bank_data.csv`
+- `accounts.csv`
+- `branches.csv`
+- `cards.csv`
+- `customers.csv`
+- `loans.csv`
+- `merchants.csv`
 
 ## Seguridad
 

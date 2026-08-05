@@ -15,9 +15,12 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIRECTORY = PROJECT_ROOT / "data"
 
 EXPECTED_BANK_FILES = (
-    "customer_data.csv",
-    "transaction_data.csv",
-    "bank_data.csv",
+    "accounts.csv",
+    "branches.csv",
+    "cards.csv",
+    "customers.csv",
+    "loans.csv",
+    "merchants.csv",
 )
 
 @mcp.tool()
